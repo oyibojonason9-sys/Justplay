@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tap Egg Mini App</title>
+
+<!-- Monetag Rewarded Interstitial -->
+<script src="https://alwingulla.com/88/tag.min.js" data-zone="YOUR_INTERSTITIAL_ZONE" async></script>
+
+<!-- Monetag Pop Ads -->
+<script src="https://alwingulla.com/88/tag.min.js" data-zone="YOUR_POP_ZONE" async></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+  <h1>🥚 Tap Egg</h1>
+
+  <div id="eggBox">
+    <div id="egg">🥚</div>
+    <p id="health">Egg Health: 100%</p>
+  </div>
+
+  <p id="sessions">Sessions left today: 20</p>
+  <p id="cooldown"></p>
+
+  <button id="tapBtn" disabled>Tap Egg</button>
+  <button id="watchAdBtn" class="hidden">Watch Ad (+2–5MB)</button>
+
+  <div class="info">
+    <p>Minimum withdrawal: <b>100 MB</b> (Weekly)</p>
+    <a href="YOUR_TELEGRAM_CHANNEL_LINK" target="_blank">📢 Join Telegram Channel</a>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="storage.js"></script>
+<script src="ads.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
